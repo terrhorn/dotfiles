@@ -45,7 +45,7 @@ All machines use **SSH signing** (not GPG). The signing key filename is set per 
 
 ## What this repo does NOT manage
 
-- **`~/.claude/settings.json`** — owned by `~/.agents`, not chezmoi. The agents repo manages Claude Code configuration to keep it portable across tools.
+- **`~/.claude/settings.json`** — not managed by chezmoi. Claude Code writes it itself.
 - **Auth state** (gh `hosts.yml`, 1Password, etc.) — per-machine, excluded via `.chezmoiignore`
 - **Runtime caches** (`.npm/`, `.cargo/`, `.bun/`, etc.)
 
