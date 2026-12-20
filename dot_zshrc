@@ -115,9 +115,6 @@ if command -v pyenv &>/dev/null; then
   export PATH="$(pyenv root)/shims:$PATH"
 fi
 
-# ~/.agents/ Copilot permission wrapper (personal only; absent on work)
-[ -d "$HOME/.agents/bin" ] && export PATH="$HOME/.agents/bin:$PATH"
-
 # chezmoi-managed scripts
 export PATH="$HOME/.local/bin:$PATH"
 
